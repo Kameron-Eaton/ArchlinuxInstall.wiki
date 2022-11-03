@@ -1,5 +1,15 @@
 # Contents
-
+1. [Archlinux Install](#1-Archlinux-Install)
+   1. [Installing ArchISO and First Boot](#1.1-Installing-ArchISO-and-First-Boot)
+   2. [Disk Partitioning](#1.2-Disk-Partitioning)
+   3. [Mounting The Disk Partitions](#1.3-Mounting-The-Disk-Partitions)
+   4. [Complete The Arch Install](#1.4-Complete-The-Arch-Install)
+   5. [Final Configurations](#1.5-Final-Configurations)
+2. [GNOME Install](#2-GNOME-Install)
+   1. [Update to latest version of arch](#2.1-Update-to-latest-version-of-arch)
+   2. [Download GNOME](#2.2-Download-GNOME)
+   3. [Start the GNOME service](#2.3-Start-the-GNOME-service)
+3. [Image of terminal](#3-Image-of-terminal)
 # Archlinux Install
 
 ## Installing ArchISO and First Boot
@@ -15,7 +25,7 @@ Partition the disk on the machine by starting with the "cfdisk /dev/sda" command
 Mount the second partition in the mount directory using "mount /dev/sda2 /mnt". Then continue by creating a boot folder in the /mnt directory. Finish mounting by mounting the boot partition to the boot folder using "mount /dev/sda1 /mnt/boot". 
 Verify that everything is in the correct position using lsblk. This command will show the name of the partitions, their size, and their mountpoint. 
 
-## Complete the Arch install
+## Complete The Arch install
 
 With the partitions mounted properly, run the "pacstrap /mnt base base-devel linux linux-firmware nano" command to finish downloading and installing necessary arch files as well as nano for necessary file editing. Once the download completes, configure fstab and arch-chroot. 
 
