@@ -39,3 +39,5 @@ Start the the GNOME desktop environment with the command "systemctl start gdm.se
 
 # Image of terminal
 
+![](https://github.com/Kameron-Eaton/ArchlinuxInstall/blob/main/Screenshot%20(72).png)
+
