@@ -21,7 +21,7 @@ With the partitions mounted properly, run the "pacstrap /mnt base base-devel lin
 
 ## Final Configurations
 
-Some final configurations include setting the time zone, setting the LANG variable to your specific locale, setting the keyboard layout, downloading a network manager, setting the root password, and rebooting the system. The next time the system reboots, it will boot into a default, configured arch shell. The next step is to download and install a working desktop environment. For this machine, I will be using GNOME desktop environment.
+Some final configurations include setting the time zone, setting the LANG variable to your specific locale, setting the keyboard layout, downloading a network manager, setting the root password, installing a boot loader (I chose grub), and rebooting the system. The next time the system reboots, it will boot into a default, configured arch shell. The next step is to download and install a working desktop environment. For this machine, I will be using GNOME desktop environment.
 
 # GNOME Install
 
