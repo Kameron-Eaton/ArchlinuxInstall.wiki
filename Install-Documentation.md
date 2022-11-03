@@ -1,15 +1,8 @@
 # Contents
-1. [Archlinux Install](#1-Archlinux-Install)
-   1. [Installing ArchISO and First Boot](#1.1-Installing-ArchISO-and-First-Boot)
-   2. [Disk Partitioning](#1.2-Disk-Partitioning)
-   3. [Mounting The Disk Partitions](#1.3-Mounting-The-Disk-Partitions)
-   4. [Complete The Arch Install](#1.4-Complete-The-Arch-Install)
-   5. [Final Configurations](#1.5-Final-Configurations)
-2. [GNOME Install](#2-GNOME-Install)
-   1. [Update to latest version of arch](#2.1-Update-to-latest-version-of-arch)
-   2. [Download GNOME](#2.2-Download-GNOME)
-   3. [Start the GNOME service](#2.3-Start-the-GNOME-service)
-3. [Image of terminal](#3-Image-of-terminal)
+1. [ARCHLINUX INSTALL](#Archlinux-Install)
+2. [GNOME INSTALL](#GNOME-Install)
+3. [IMAGE OF TERMINAL](#Image-of-terminal)
+   
 # Archlinux Install
 
 ## Installing ArchISO and First Boot
