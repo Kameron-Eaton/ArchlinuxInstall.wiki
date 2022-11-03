@@ -36,3 +36,6 @@ Download the GNOME package with "pacman -S gnome"
 ## Start the GNOME service
 
 Start the the GNOME desktop environment with the command "systemctl start gdm.service". Once the environment opens, open a command console and use the command "systemctl enable gdm.service" to boot directly into the desktop environment. Reboot the system to ensure this works and install/customize whatever applications you want. 
+
+# Image of terminal
+
