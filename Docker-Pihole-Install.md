@@ -9,7 +9,7 @@ I will be installing docker on the Arch installation. The command "sudo pacman -
 
 # Pihole Install
 
-Start with an open terminal and run docker with the command "sudo systemctl start docker". Once docker is running, pull the pihole application from the docker hub using "docker pull pihole/pihole". The next step is to configure the DNS in the resolve.conf file and change it to 8.8.8.8 which is google's default DNS.After the DNS is set, the next step is to create a docker-compose.yml file that compose will use when running. 
+Start with an open terminal and run docker with the command "sudo systemctl start docker". Once docker is running, pull the pihole application from the docker hub using "docker pull pihole/pihole". The next step is to configure the DNS in the resolve.conf file and change it to 8.8.8.8 which is Google's default DNS. After the DNS is set, the next step is to create a docker-compose.yml file that compose will use when running. 
 
 ## Compose file
 
